@@ -12,7 +12,7 @@ student_name VARCHAR(100),
 email VARCHAR(100),
 age INT,
 gender VARCHAR(100),
-department_id INT,
+dept_id INT,
 admission_date DATE,
 dept_id INT,
 FOREIGN KEY (dept_id) REFERENCES departments(dept_id)
