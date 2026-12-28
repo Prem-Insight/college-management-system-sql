@@ -7,7 +7,7 @@ INSERT INTO departments (dept_name)VALUES
 ('Electronics');
 
 INSERT INTO students 
-(student_name, email, age, gender, department_id, admission_date)
+(student_name, email, age, gender, dept_id, admission_date)
 VALUES
 ('Rahul Sharma', 'rahul@gmail.com', 20, 'Male', 1, '2025-07-10'),
 ('Priya Verma', 'priya@gmail.com', 21, 'Female', 1, '2025-07-12'),
